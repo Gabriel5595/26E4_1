@@ -1,0 +1,3 @@
+monitor_transporte:
+  ros__parameters:
+    temperatura_limite: 26.0
