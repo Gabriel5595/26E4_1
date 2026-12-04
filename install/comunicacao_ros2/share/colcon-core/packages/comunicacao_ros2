@@ -1,1 +1,1 @@
-geometry_msgs:rclpy:sensor_msgs:std_msgs:std_srvs
+example_interfaces:gazebo_ros:geometry_msgs:launch:launch_ros:rclpy:robot_state_publisher:sensor_msgs:std_msgs:std_srvs
