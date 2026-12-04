@@ -42,6 +42,8 @@ setup(
             'comunicacao_ros2.patrulha_client:main',
             'coordenador_vigilancia = '
             'comunicacao_ros2.coordenador_vigilancia:main',
+            'monitor_transporte = '
+            'comunicacao_ros2.monitor_transporte:main',
         ],
     },
 )
